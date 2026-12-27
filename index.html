@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Malikk 💗</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;color:#65465f;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#ffe4ef,#eee1ff,#fff4f8);
+}
+main{width:min(92%,760px);margin:auto;padding:24px 0}
+header{text-align:center;font:600 12px Arial,sans-serif;
+ letter-spacing:2px;color:#98587e;margin-bottom:18px}
+.progress{height:6px;background:white;border-radius:10px;
+ overflow:hidden;margin:14px 0 22px}
+#bar{height:100%;width:25%;background:#ce77ac;transition:width .4s}
+.page{display:none}
+.page.active{display:block;animation:appear .6s ease}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}
+ to{opacity:1;transform:translateY(0)}}
+.panel{background:#ffffffd9;border:1px solid white;
+ border-radius:28px;padding:28px 20px;text-align:center;
+ box-shadow:0 14px 40px #9d65932b}
+h1{font-size:clamp(38px,10vw,68px);line-height:1.1;
+ font-weight:normal;color:#a44d80;margin:14px 0}
+h2{font-size:clamp(30px,7vw,46px);font-weight:normal;
+ color:#a44d80;margin:12px 0 20px}
+p{font-size:17px;line-height:1.75}
+.kicker{font:600 11px Arial,sans-serif;letter-spacing:2px;
+ color:#a36b93;text-transform:uppercase}
+.big{font-size:76px;display:inline-block;margin:20px 0 4px;
+ animation:bob 2.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.date{display:inline-block;background:#fbe1ee;border-radius:30px;
+ padding:10px 18px;font:600 14px Arial,sans-serif}
+.count{display:flex;justify-content:center;gap:7px;margin:20px 0}
+.unit{flex:1;max-width:95px;padding:12px 3px;background:#fff1f7;
+ border:1px solid #f3d4e5;border-radius:15px}
+.unit b{display:block;font:700 25px Arial,sans-serif;color:#a44d80}
+.unit small{font:12px Arial,sans-serif}
+nav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+button{border:0;border-radius:30px;padding:14px 20px;
+ font:600 14px Arial,sans-serif;color:white;cursor:pointer;
+ background:linear-gradient(120deg,#cf6d9f,#9271c4)}
+button.back{background:white;color:#925b80;border:1px solid #e6c4dc}
+button:focus-visible{outline:3px solid #9d66bb;outline-offset:3px}
+.letter{text-align:left;background:#fff8fb;border:1px solid #efd4e5;
+ padding:22px;border-radius:18px}
+.signature{text-align:right;color:#a44d80;font-style:italic}
+.memories{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.memory{background:linear-gradient(145deg,#fff2f8,#f1e8ff);
+ border:1px solid #efd9e9;border-radius:18px;padding:18px 12px}
+.memory span{font-size:35px}
+.memory h3{font-size:19px;color:#98557e;margin:9px 0}
+.memory p{font:14px/1.6 Arial,sans-serif;margin:0}
+#wish{display:none;background:#fff0f7;border:1px dashed #d58db6;
+ padding:18px;border-radius:18px;margin-top:20px}
+#wish.show{display:block;animation:appear .6s ease}
+.spark{position:fixed;bottom:-40px;pointer-events:none;z-index:10;
+ animation:fly 3s linear forwards}
+@keyframes fly{to{transform:translateY(-115vh) rotate(300deg);opacity:0}}
+footer{text-align:center;font:12px Arial,sans-serif;color:#986d8e;
+ margin:24px 0}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;
+ animation-iteration-count:1!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<main>
+<header>✦ A LITTLE WORLD FOR MALIKK ✦
+<div class="progress"><div id="bar"></div></div>
+<div id="pageNumber">PAGE 1 OF 4</div></header>
+
+<section class="page active" id="p1">
+<div class="panel">
+<div class="kicker">A special day for a special friend</div>
+<div class="big">🎂</div>
+<h1>Happy Birthday,<br>Malikk!</h1>
+<p>May your birthday be filled with laughter, lovely surprises
+and the kind of happiness that stays with you all year. ✨</p>
+<div class="date">29 December 2026</div>
+<div class="count">
+<div class="unit"><b id="days">00</b><small>Days</small></div>
+<div class="unit"><b id="hours">00</b><small>Hours</small></div>
+<div class="unit"><b id="mins">00</b><small>Minutes</small></div>
+<div class="unit"><b id="secs">00</b><small>Seconds</small></div>
+</div>
+<p id="countMessage">Counting down to your special day!</p>
+</div>
+<nav><span></span><button onclick="go(2)">Open letter 💌 →</button></nav>
+</section>
+
+<section class="page" id="p2">
+<div class="panel">
+<div class="kicker">From the heart</div>
+<div class="big">💌</div>
+<h2>Dear Malikk,</h2>
+<div class="letter">
+<p>Happy birthday to a wonderful friend! I hope today reminds
+you how much happiness you bring into the lives of the people
+around you.</p>
+<p>Thank you for the laughter, the conversations and all the
+little moments that make friendship so special. I am grateful
+for the memories we have and excited for the ones still to come.</p>
+<p>May this new year of your life bring you peace, confidence,
+success and countless reasons to smile. Keep following your
+dreams and never forget how special you are.</p>
+<p>Have the most beautiful birthday! 💗</p>
+<div class="signature">With warm wishes ✨</div>
+</div>
+</div>
+<nav><button class="back" onclick="go(1)">← Back</button>
+<button onclick="go(3)">Memories 🌷 →</button></nav>
+</section>
+
+<section class="page" id="p3">
+<div class="panel">
+<div class="kicker">Our friendship scrapbook</div>
+<h2>Sweet Memories 🌷</h2>
+<p>Little moments worth keeping close.</p>
+<div class="memories">
+<article class="memory"><span>😂</span><h3>The Laughs</h3>
+<p>Those silly moments that make an ordinary day unforgettable.</p></article>
+<article class="memory"><span>💬</span><h3>The Talks</h3>
+<p>Conversations about everything and nothing at all.</p></article>
+<article class="memory"><span>🌈</span><h3>Little Moments</h3>
+<p>Simple days made brighter by good company.</p></article>
+<article class="memory"><span>💗</span><h3>Our Friendship</h3>
+<p>Kindness, support and many more memories to come.</p></article>
+</div>
+</div>
+<nav><button class="back" onclick="go(2)">← Back</button>
+<button onclick="go(4)">Final surprise 🎁 →</button></nav>
+</section>
+
+<section class="page" id="p4">
+<div class="panel">
+<div class="kicker">One last birthday surprise</div>
+<div class="big">🎁</div>
+<h2>Make a wish!</h2>
+<p>Close your eyes, make a birthday wish, then open your gift.</p>
+<button onclick="reveal()">Open your gift 💝</button>
+<div id="wish">
+<div class="big">🎉</div>
+<h2>Keep shining, Malikk!</h2>
+<p>May your days be bright, your heart be light and your dreams
+come true. You deserve a year full of beautiful moments.</p>
+<p><strong>Happy Birthday once again! 🎂💗</strong></p>
+<button onclick="confetti()">Celebrate again ✨</button>
+</div>
+</div>
+<nav><button class="back" onclick="go(3)">← Back</button>
+<button onclick="go(1)">Start again ↻</button></nav>
+</section>
+<footer>Made with care for Malikk ♡</footer>
+</main>
+<script>
+function go(n){
+ document.querySelectorAll('.page').forEach((p,i)=>
+  p.classList.toggle('active',i===n-1));
+ document.getElementById('pageNumber').textContent='PAGE '+n+' OF 4';
+ document.getElementById('bar').style.width=(n*25)+'%';
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+const target=new Date('2026-12-29T00:00:00+05:30').getTime();
+function tick(){
+ let d=Math.max(0,target-Date.now());
+ let values=[Math.floor(d/86400000),Math.floor(d/3600000)%24,
+ Math.floor(d/60000)%60,Math.floor(d/1000)%60];
+ ['days','hours','mins','secs'].forEach((id,i)=>
+ document.getElementById(id).textContent=String(values[i]).padStart(2,'0'));
+ if(d===0)document.getElementById('countMessage').textContent=
+ 'Happy Birthday, Malikk! 🎉';
+}
+tick();setInterval(tick,1000);
+function confetti(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const icons=['🎊','💗','✨','🌸','⭐'];
+ for(let i=0;i<45;i++){
+  const s=document.createElement('span');
+  s.className='spark';s.textContent=icons[i%icons.length];
+  s.style.left=Math.random()*100+'vw';
+  s.style.fontSize=(16+Math.random()*18)+'px';
+  s.style.animationDelay=Math.random()*.7+'s';
+  document.body.appendChild(s);setTimeout(()=>s.remove(),4000);
+ }
+}
+function reveal(){
+ document.getElementById('wish').classList.add('show');confetti();
+}
+</script>
+</body>
+</html>
